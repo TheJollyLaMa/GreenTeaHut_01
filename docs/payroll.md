@@ -13,7 +13,7 @@ Hut's already deployed treasury pays native Base USDC directly:
 - USDC: `0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913`, six decimals.
 - Configuration: [payroll-assets.json](../payroll-assets.json).
 - Public queue: [payroll-queue.json](../payroll-queue.json).
-- Registry and exact decimal-string totals: [contributor-accounts.json](../contributor-accounts.json).
+- Registry and exact decimal-string totals: [contributor-accounts.json](../contributor-accounts.json). Contributors registered in any other Decent payroll repo are imported automatically by **Sync Shared Contributors** ([how it works](https://github.com/TheJollyLaMa/DecentBusking/blob/main/docs/PAYROLL.md#merge-and-recovery)).
 
 No new ART rewards or Artizen integration. The immutable OP archive retains
 its original historical descriptions and proof links, including past Artizen
