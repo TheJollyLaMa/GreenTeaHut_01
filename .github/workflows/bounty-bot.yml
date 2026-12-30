@@ -33,6 +33,11 @@ jobs:
         with:
           ref: main
           fetch-depth: 0
+      - name: Import shared contributor registrations
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/syncSharedContributors.js
       - name: Queue merged PR payout
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
