@@ -19,6 +19,45 @@
       "usdcPending": "0",
       "ideasCredited": [],
       "issuesClosed": []
+    },
+    {
+      "github": "withinthevacuum",
+      "displayName": "withinthevacuum",
+      "role": "contributor",
+      "walletAddress": "0x405Bb3Cdf23833bb27BAD6629b7cd4f01688235f",
+      "usdcEarned": "0",
+      "usdcPending": "0",
+      "ideasCredited": [],
+      "issuesClosed": [],
+      "registeredAt": "2026-12-30T01:16:07.523Z",
+      "sharedFrom": "TheJollyLaMa/DecentBusking",
+      "notes": "Shared registration imported from TheJollyLaMa/DecentBusking."
+    },
+    {
+      "github": "joseacabrerav",
+      "displayName": "Jose Cabrera",
+      "role": "contributor",
+      "walletAddress": "0xE4FA0660AA101c000Afd65feC97aa7Ec7a544533",
+      "usdcEarned": "0",
+      "usdcPending": "0",
+      "ideasCredited": [],
+      "issuesClosed": [],
+      "registeredAt": "2026-12-30T01:16:07.523Z",
+      "sharedFrom": "TheJollyLaMa/DecentBusking",
+      "notes": "Shared registration imported from TheJollyLaMa/DecentBusking."
+    },
+    {
+      "github": "bertux",
+      "displayName": "Bertux",
+      "role": "contributor",
+      "walletAddress": "0x476E2651BF97dE8a26e4A05a9c8e00A6EFa1390c",
+      "usdcEarned": "0",
+      "usdcPending": "0",
+      "ideasCredited": [],
+      "issuesClosed": [],
+      "registeredAt": "2026-12-30T01:16:07.523Z",
+      "sharedFrom": "TheJollyLaMa/DecentBusking",
+      "notes": "Shared registration imported from TheJollyLaMa/DecentBusking."
     }
   ]
 }
